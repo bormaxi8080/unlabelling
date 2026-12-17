@@ -1,5 +1,11 @@
 # Unlabelling | Антимаркировка
 
+## Licenses / Лицензии
+
+OVD-Info’s [WTFPL](LICENSE.md) covers the extension code. Montserrat is distributed under [SIL OFL 1.1](src/popup/fonts/OFL.txt). See [third-party notices](THIRD_PARTY_NOTICES.md) for the bundled libraries.
+
+Лицензии шрифтов Montserrat и сторонних библиотек включены в архив расширения в каталоге `licenses/`.
+
 ## Abolish labels of ‘foreign agents’ media
 
 Cloned from https://gitlab.com/ovd-info/inoplugin/unlabelling

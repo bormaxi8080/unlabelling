@@ -3,6 +3,12 @@ const CopyPlugin = require('copy-webpack-plugin');
 const TerserPlugin = require("terser-webpack-plugin");
 
 const copy = [
+    { from: 'src/popup/fonts/OFL.txt', to: 'licenses/OFL.txt' },
+    { from: 'LICENSE.md', to: 'LICENSE.md' },
+    { from: 'THIRD_PARTY_NOTICES.md', to: 'THIRD_PARTY_NOTICES.md' },
+    { from: 'node_modules/webextension-polyfill/LICENSE', to: 'licenses/MPL-2.0.txt' },
+    { from: 'node_modules/reflect-metadata/LICENSE', to: 'licenses/Apache-2.0.txt' },
+    { from: 'node_modules/reflect-metadata/CopyrightNotice.txt', to: 'licenses/reflect-Copyright.txt' },
     {
         from: 'node_modules/webextension-polyfill/dist/browser-polyfill.min.js',
         to: 'browser-polyfill.min.js',

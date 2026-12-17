@@ -1,6 +1,6 @@
 {
   "name": "unlabelling",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Abolish labels of 'foreign agents' media",
   "main": "background.ts",
   "scripts": {
